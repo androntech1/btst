@@ -13,10 +13,10 @@ Access the full interactive dashboard with real-time sortable tables, AI score m
 
 👉 **[https://androntech1.github.io/btst/](https://androntech1.github.io/btst/)**
 
-### ⚡ Latest Scan Summary (07 December 2026)
-- **ScanX Candidates:** 59
+### ⚡ Latest Scan Summary (08 December 2026)
+- **ScanX Candidates:** 52
 - **Passed 52W High Filter:** 27 stocks within 10% of 52W High
-- **Top Rule-Based Pick:** **Regaal Resources** (Composite: **80.9/100**)
+- **Top Rule-Based Pick:** **Aarti Drugs** (Composite: **84.2/100**)
 - **Data Exports:** [`data/data_latest.json`](data/data_latest.json) • [`data/manifest.json`](data/manifest.json) • raw/processed under [`data/`](data/)
 
 ---
