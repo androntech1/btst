@@ -13,10 +13,10 @@ Access the full interactive dashboard with real-time sortable tables, AI score m
 
 👉 **[https://androntech1.github.io/btst/](https://androntech1.github.io/btst/)**
 
-### ⚡ Latest Scan Summary (10 December 2026)
-- **ScanX Candidates:** 42
-- **Passed 52W High Filter:** 24 stocks within 10% of 52W High
-- **Top Rule-Based Pick:** **Motilal Oswal Financial Services** (Composite: **72.0/100**)
+### ⚡ Latest Scan Summary (12 December 2026)
+- **ScanX Candidates:** 26
+- **Passed 52W High Filter:** 14 stocks within 10% of 52W High
+- **Top Rule-Based Pick:** **Sunrakshakk Industries** (Composite: **78.2/100**)
 - **Data Exports:** [`data/data_latest.json`](data/data_latest.json) • [`data/manifest.json`](data/manifest.json) • raw/processed under [`data/`](data/)
 
 ---
