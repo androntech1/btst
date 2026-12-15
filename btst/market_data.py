@@ -91,6 +91,19 @@ def get_next_event(ticker):
     return best
 
 
+def session_date():
+    """
+    Trading session the live ScanX data belongs to: the date of NIFTY's latest daily bar.
+    GitHub can start scheduled runs many hours late, so the wall-clock date may be the next
+    morning, a weekend or a holiday. Falls back to today if Yahoo is unavailable.
+    """
+    try:
+        return yf.Ticker("^NSEI").history(period="10d", auto_adjust=False, keepna=True).index[-1].date()
+    except Exception as e:
+        print(f"WARNING: could not resolve the trading session, using today's date: {e}")
+        return datetime.now().date()
+
+
 def _to_float(x):
     try:
         return float(x)

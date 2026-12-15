@@ -27,6 +27,11 @@ def main():
     print("\nFetching data from ScanX API...")
     headers_list, rows, raw = scanx.fetch_universe()
     print(f"ScanX returned {len(rows)} momentum stocks.")
+    if not rows:
+        # Before the market opens ScanX answers with no rows AND no headers. Nothing to rank:
+        # keep the last good scan on the dashboard instead of crashing or blanking it.
+        print("::warning::ScanX returned no stocks; keeping the previous scan.")
+        return
 
     # 2. 52-week-high proximity + technicals + events -> flat candidate objects
     candidates = market_data.enrich_candidates(headers_list, rows)
@@ -69,7 +74,7 @@ def main():
 
     # 5. Processed output (flat, dashboard-ready)
     now = datetime.now()
-    today_date = now.strftime("%Y-%m-%d")
+    today_date = market_data.session_date().isoformat()
 
     processed = {
         "date": today_date,

@@ -12,11 +12,15 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: fetch-data
+
 jobs:
   run-screener:
     runs-on: ubuntu-latest
 
     env:
+      TZ: Asia/Kolkata
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
 
     steps:
@@ -25,13 +29,13 @@ jobs:
       # Checkout repository
       # --------------------------------------------------
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # --------------------------------------------------
       # Setup Python
       # --------------------------------------------------
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.10'
           cache: 'pip'
@@ -68,4 +72,5 @@ jobs:
 
           git commit -m "Update daily stock scanner results $(date +'%Y-%m-%d')"
 
+          git pull --rebase
           git push
