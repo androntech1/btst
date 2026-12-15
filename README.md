@@ -14,9 +14,9 @@ Access the full interactive dashboard with real-time sortable tables, AI score m
 👉 **[https://androntech1.github.io/btst/](https://androntech1.github.io/btst/)**
 
 ### ⚡ Latest Scan Summary (15 December 2026)
-- **ScanX Candidates:** 14
-- **Passed 52W High Filter:** 7 stocks within 10% of 52W High
-- **Top Rule-Based Pick:** **Modern Threads** (Composite: **66.8/100**)
+- **ScanX Candidates:** 40
+- **Passed 52W High Filter:** 21 stocks within 10% of 52W High
+- **Top Rule-Based Pick:** **SPR Auto Technologies** (Composite: **80.3/100**)
 - **Data Exports:** [`data/data_latest.json`](data/data_latest.json) • [`data/manifest.json`](data/manifest.json) • raw/processed under [`data/`](data/)
 
 ---
