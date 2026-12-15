@@ -7,17 +7,25 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 ---
 
-## 🌐 Live Web Dashboard
+**[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-Access the full interactive dashboard with real-time sortable tables, AI score meters, strength tags, risk flags, and historical scans:
+## ⚡ Latest scan: 15 December 2026
 
-👉 **[https://androntech1.github.io/btst/](https://androntech1.github.io/btst/)**
+Scanned at 2026-12-16 01:19:50 IST. 40 stocks passed the momentum filter and 21 of them are within 10% of their 52-week high.
 
-### ⚡ Latest Scan Summary (15 December 2026)
-- **ScanX Candidates:** 40
-- **Passed 52W High Filter:** 21 stocks within 10% of 52W High
 - **Top Rule-Based Pick:** **SPR Auto Technologies** (Composite: **80.3/100**)
-- **Data Exports:** [`data/data_latest.json`](data/data_latest.json) • [`data/manifest.json`](data/manifest.json) • raw/processed under [`data/`](data/)
+
+| # | Stock | Price | Day | RSI | From 52W high | Score |
+| ---: | :--- | ---: | ---: | ---: | ---: | ---: |
+| 1 | SPR Auto Technologies (`SHRIPISTON`) | 4,737.90 | +8.14% | 71 | -2.17% | 80.3 |
+| 2 | HLE Glascoat (`HLEGLAS`) | 474.95 | +9.99% | 71 | -2.07% | 73.0 |
+| 3 | Ramkrishna Forgings (`RKFORGE`) | 913.70 | +6.93% | 77 | -0.89% | 72.7 |
+| 4 | Modern Threads (`MODTHREAD`) | 66.98 | +16.00% | 75 | -3.32% | 66.7 |
+| 5 | Sona BLW Precision Forgings (`SONACOMS`) | 999.00 | +1.94% | 72 | -1.42% | 63.0 |
+
+_AI ranking was unavailable for this scan; the table is the rule-based ranking._
+
+Check the scan time before acting on it: GitHub can start scheduled runs hours late.
 
 ---
 
@@ -74,7 +82,7 @@ you set `AI_ENABLED=false` — the rule-based composite still runs standalone.
 The [`fetch_data.yml`](.github/workflows/fetch_data.yml) workflow runs the same
 `python run_screener.py` entry point in CI:
 - **Scheduled:** automatically **Monday to Friday at 3:10 PM IST** (`10 15 * * 1-5`,
-  `Asia/Kolkata`) — 20 minutes before market close, timed for BTST / momentum entries.
+  `Asia/Kolkata`), 20 minutes before market close. GitHub often starts it later than that.
 - **Manual:** open the repo's **Actions** tab → *Fetch and Filter ScanX Data* →
   **Run workflow** (`workflow_dispatch`) to trigger an off-schedule scan.
 - **Secret required:** add `OPENROUTER_API_KEY` under **Settings → Secrets and
