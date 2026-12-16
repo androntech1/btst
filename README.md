@@ -11,15 +11,17 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 ## ⚡ Latest scan: 16 December 2026
 
-Scanned at 2026-12-16 10:00:59 IST. 4 stocks passed the momentum filter and 3 of them are within 10% of their 52-week high.
+Scanned at 2026-12-17 01:07:45 IST. 21 stocks passed the momentum filter and 14 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Manaksia** (Composite: **53.4/100**)
+- **Top Rule-Based Pick:** **Grand Oak Canyons Distillery** (Composite: **75.0/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Manaksia (`MANAKSIA`) | 67.06 | +5.14% | 69 | -8.64% | 53.4 |
-| 2 | Bajaj HealthCare (`BAJAJHCARE`) | 454.85 | +9.85% | 80 | -2.56% | 45.8 |
-| 3 | HLE Glascoat (`HLEGLAS`) | 481.00 | +1.27% | 71 | -5.69% | 41.3 |
+| 1 | Grand Oak Canyons Distillery (`GRANDOAK`) | 41.12 | +19.99% | 74 | 0.00% | 75.0 |
+| 2 | Ajax Engineering (`AJAXENGG`) | 675.60 | +1.50% | 76 | -5.91% | 71.4 |
+| 3 | Solara Active Pharma Sciences (`SOLARA`) | 740.55 | +6.85% | 71 | -4.32% | 68.0 |
+| 4 | Karnika Industries (`KARNIKA`) | 174.05 | +6.78% | 74 | 3.91% | 67.8 |
+| 5 | BLS E-Services (`BLSE`) | 170.28 | +3.29% | 77 | -2.25% | 66.0 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
