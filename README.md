@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 16 December 2026
+## ⚡ Latest scan: 17 December 2026
 
-Scanned at 2026-12-17 01:07:45 IST. 21 stocks passed the momentum filter and 14 of them are within 10% of their 52-week high.
+Scanned at 2026-12-17 21:31:38 IST. 31 stocks passed the momentum filter and 14 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Grand Oak Canyons Distillery** (Composite: **75.0/100**)
+- **Top Rule-Based Pick:** **Anand Rathi Wealth** (Composite: **72.4/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Grand Oak Canyons Distillery (`GRANDOAK`) | 41.12 | +19.99% | 74 | 0.00% | 75.0 |
-| 2 | Ajax Engineering (`AJAXENGG`) | 675.60 | +1.50% | 76 | -5.91% | 71.4 |
-| 3 | Solara Active Pharma Sciences (`SOLARA`) | 740.55 | +6.85% | 71 | -4.32% | 68.0 |
-| 4 | Karnika Industries (`KARNIKA`) | 174.05 | +6.78% | 74 | 3.91% | 67.8 |
-| 5 | BLS E-Services (`BLSE`) | 170.28 | +3.29% | 77 | -2.25% | 66.0 |
+| 1 | Anand Rathi Wealth (`ANANDRATHI`) | 2,505.00 | +4.03% | 73 | -0.36% | 72.4 |
+| 2 | INOX India (`INOXINDIA`) | 2,686.40 | +12.67% | 80 | -1.42% | 71.0 |
+| 3 | SEDEMAC Mechatronics (`SEDEMAC`) | 3,584.60 | +3.50% | 66 | -1.79% | 70.6 |
+| 4 | Vijay Solvex (`VIJSOLX`) | 918.10 | +10.54% | 67 | -7.87% | 68.6 |
+| 5 | Leela Palaces Hotels & Resorts (`THELEELA`) | 782.75 | +1.82% | 77 | -1.07% | 63.1 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
