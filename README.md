@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 17 December 2026
+## ⚡ Latest scan: 18 December 2026
 
-Scanned at 2026-12-17 21:31:38 IST. 31 stocks passed the momentum filter and 14 of them are within 10% of their 52-week high.
+Scanned at 2026-12-18 21:26:32 IST. 38 stocks passed the momentum filter and 21 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Anand Rathi Wealth** (Composite: **72.4/100**)
+- **Top Rule-Based Pick:** **Graphite** (Composite: **88.9/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Anand Rathi Wealth (`ANANDRATHI`) | 2,505.00 | +4.03% | 73 | -0.36% | 72.4 |
-| 2 | INOX India (`INOXINDIA`) | 2,686.40 | +12.67% | 80 | -1.42% | 71.0 |
-| 3 | SEDEMAC Mechatronics (`SEDEMAC`) | 3,584.60 | +3.50% | 66 | -1.79% | 70.6 |
-| 4 | Vijay Solvex (`VIJSOLX`) | 918.10 | +10.54% | 67 | -7.87% | 68.6 |
-| 5 | Leela Palaces Hotels & Resorts (`THELEELA`) | 782.75 | +1.82% | 77 | -1.07% | 63.1 |
+| 1 | Graphite (`GRAPHITE`) | 868.35 | +8.26% | 67 | -0.69% | 88.9 |
+| 2 | Sheetal Cool Products (`SCPL`) | 789.85 | +5.12% | 75 | -1.87% | 85.4 |
+| 3 | Action Construction Equipment (`ACE`) | 1,380.90 | +2.85% | 73 | -1.86% | 80.8 |
+| 4 | Shaily Engineering Plastics (`SHAILY`) | 3,799.50 | +6.91% | 71 | -1.55% | 73.2 |
+| 5 | BSE (`BSE`) | 4,317.10 | +9.21% | 67 | -2.92% | 72.6 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
