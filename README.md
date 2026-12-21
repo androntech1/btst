@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 18 December 2026
+## ⚡ Latest scan: 21 December 2026
 
-Scanned at 2026-12-18 21:26:32 IST. 38 stocks passed the momentum filter and 21 of them are within 10% of their 52-week high.
+Scanned at 2026-12-22 00:55:00 IST. 31 stocks passed the momentum filter and 18 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Graphite** (Composite: **88.9/100**)
+- **Top Rule-Based Pick:** **Metropolis Healthcare** (Composite: **76.1/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Graphite (`GRAPHITE`) | 868.35 | +8.26% | 67 | -0.69% | 88.9 |
-| 2 | Sheetal Cool Products (`SCPL`) | 789.85 | +5.12% | 75 | -1.87% | 85.4 |
-| 3 | Action Construction Equipment (`ACE`) | 1,380.90 | +2.85% | 73 | -1.86% | 80.8 |
-| 4 | Shaily Engineering Plastics (`SHAILY`) | 3,799.50 | +6.91% | 71 | -1.55% | 73.2 |
-| 5 | BSE (`BSE`) | 4,317.10 | +9.21% | 67 | -2.92% | 72.6 |
+| 1 | Metropolis Healthcare (`METROPOLIS`) | 662.80 | +4.99% | 75 | -1.28% | 76.1 |
+| 2 | Belrise Industries (`BELRISE`) | 279.67 | +15.46% | 79 | -1.32% | 74.0 |
+| 3 | Hindustan Aeronautics (`HAL`) | 5,762.50 | +3.61% | 76 | -3.39% | 71.4 |
+| 4 | Acutaas Chemicals (`ACUTAAS`) | 4,356.10 | +2.41% | 67 | -0.88% | 68.0 |
+| 5 | Privi Speciality Chemicals (`PRIVISCL`) | 4,181.20 | +4.97% | 81 | -0.35% | 64.7 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
