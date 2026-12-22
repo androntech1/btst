@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 21 December 2026
+## ⚡ Latest scan: 22 December 2026
 
-Scanned at 2026-12-22 00:55:00 IST. 31 stocks passed the momentum filter and 18 of them are within 10% of their 52-week high.
+Scanned at 2026-12-22 22:42:37 IST. 22 stocks passed the momentum filter and 12 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Metropolis Healthcare** (Composite: **76.1/100**)
+- **Top Rule-Based Pick:** **Haldyn Glass** (Composite: **80.1/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Metropolis Healthcare (`METROPOLIS`) | 662.80 | +4.99% | 75 | -1.28% | 76.1 |
-| 2 | Belrise Industries (`BELRISE`) | 279.67 | +15.46% | 79 | -1.32% | 74.0 |
-| 3 | Hindustan Aeronautics (`HAL`) | 5,762.50 | +3.61% | 76 | -3.39% | 71.4 |
-| 4 | Acutaas Chemicals (`ACUTAAS`) | 4,356.10 | +2.41% | 67 | -0.88% | 68.0 |
-| 5 | Privi Speciality Chemicals (`PRIVISCL`) | 4,181.20 | +4.97% | 81 | -0.35% | 64.7 |
+| 1 | Haldyn Glass (`HALDYNGL`) | 175.40 | +6.75% | 71 | -2.55% | 80.1 |
+| 2 | Harsha Engineers (`HARSHA`) | 491.30 | +9.48% | 72 | -3.67% | 74.7 |
+| 3 | L&T Technology Services (`LTTS`) | 4,709.80 | +4.46% | 69 | -0.62% | 73.8 |
+| 4 | Acutaas Chemicals (`ACUTAAS`) | 4,443.50 | +2.01% | 70 | -0.54% | 68.8 |
+| 5 | Sahajanand Medical Technologies (`SMT`) | 641.95 | +11.30% | 76 | -2.54% | 68.7 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
