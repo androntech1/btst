@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 22 December 2026
+## ⚡ Latest scan: 23 December 2026
 
-Scanned at 2026-12-22 22:42:37 IST. 22 stocks passed the momentum filter and 12 of them are within 10% of their 52-week high.
+Scanned at 2026-12-23 22:21:31 IST. 19 stocks passed the momentum filter and 12 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Haldyn Glass** (Composite: **80.1/100**)
+- **Top Rule-Based Pick:** **Sai Capital** (Composite: **75.0/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Haldyn Glass (`HALDYNGL`) | 175.40 | +6.75% | 71 | -2.55% | 80.1 |
-| 2 | Harsha Engineers (`HARSHA`) | 491.30 | +9.48% | 72 | -3.67% | 74.7 |
-| 3 | L&T Technology Services (`LTTS`) | 4,709.80 | +4.46% | 69 | -0.62% | 73.8 |
-| 4 | Acutaas Chemicals (`ACUTAAS`) | 4,443.50 | +2.01% | 70 | -0.54% | 68.8 |
-| 5 | Sahajanand Medical Technologies (`SMT`) | 641.95 | +11.30% | 76 | -2.54% | 68.7 |
+| 1 | Sai Capital (`SAICAPI`) | 197.28 | +20.00% | 76 | 0.00% | 75.0 |
+| 2 | Harsha Engineers (`HARSHA`) | 501.40 | +2.06% | 75 | -3.58% | 69.4 |
+| 3 | Aegis Vopak Terminals (`AEGISVOPAK`) | 320.00 | +2.93% | 70 | -1.83% | 66.2 |
+| 4 | Zim Laboratories (`ZIMLAB`) | 172.90 | +11.20% | 71 | -6.12% | 63.6 |
+| 5 | Aegis Logistics (`AEGISLOG`) | 1,574.10 | +6.22% | 75 | -0.37% | 63.5 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
