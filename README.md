@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 23 December 2026
+## ⚡ Latest scan: 24 December 2026
 
-Scanned at 2026-12-23 22:21:31 IST. 19 stocks passed the momentum filter and 12 of them are within 10% of their 52-week high.
+Scanned at 2026-12-24 22:20:07 IST. 21 stocks passed the momentum filter and 8 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Sai Capital** (Composite: **75.0/100**)
+- **Top Rule-Based Pick:** **Total Transport Systems** (Composite: **85.5/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Sai Capital (`SAICAPI`) | 197.28 | +20.00% | 76 | 0.00% | 75.0 |
-| 2 | Harsha Engineers (`HARSHA`) | 501.40 | +2.06% | 75 | -3.58% | 69.4 |
-| 3 | Aegis Vopak Terminals (`AEGISVOPAK`) | 320.00 | +2.93% | 70 | -1.83% | 66.2 |
-| 4 | Zim Laboratories (`ZIMLAB`) | 172.90 | +11.20% | 71 | -6.12% | 63.6 |
-| 5 | Aegis Logistics (`AEGISLOG`) | 1,574.10 | +6.22% | 75 | -0.37% | 63.5 |
+| 1 | Total Transport Systems (`TOTAL`) | 88.36 | +7.03% | 68 | -1.11% | 85.5 |
+| 2 | Fine Organic Industries (`FINEORG`) | 7,271.50 | +10.02% | 79 | -1.74% | 74.6 |
+| 3 | TCPL Packaging (`TCPLPACK`) | 4,835.90 | +3.18% | 68 | -1.49% | 69.2 |
+| 4 | Symbiotec Pharmalab (`SYMBIOTEC`) | 1,817.90 | +7.61% | 70 | -0.82% | 61.2 |
+| 5 | Astra Microwave Products (`ASTRAMICRO`) | 1,892.50 | +4.99% | 65 | -3.44% | 60.1 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
