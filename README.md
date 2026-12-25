@@ -11,7 +11,7 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 ## ⚡ Latest scan: 24 December 2026
 
-Scanned at 2026-12-24 22:20:07 IST. 21 stocks passed the momentum filter and 8 of them are within 10% of their 52-week high.
+Scanned at 2026-12-25 22:19:50 IST. 21 stocks passed the momentum filter and 8 of them are within 10% of their 52-week high.
 
 - **Top Rule-Based Pick:** **Total Transport Systems** (Composite: **85.5/100**)
 
