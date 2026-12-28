@@ -1,0 +1,345 @@
+{
+    "date": "2026-12-28",
+    "timestamp": "2026-12-29 01:47:53",
+    "ai_enabled": true,
+    "ai_provider": "openrouter",
+    "ai_model": "google/gemini-2.5-flash",
+    "counts": {
+        "scanx_universe": 15,
+        "near_52w": 5
+    },
+    "candidates": [
+        {
+            "symbol": "TOTAL",
+            "name": "Total Transport Systems",
+            "ltp": 94.04,
+            "change": 5.680000000000007,
+            "pct_change": 6.42824807605252,
+            "volume": 77019.0,
+            "rsi": 74.52817,
+            "pe": 10.3,
+            "mcap_cr": 151.65805409200001,
+            "open": 90.3,
+            "bc_open": 85.0,
+            "bc_close": 88.36,
+            "wk52_high": 94.95,
+            "dist_52w_pct": -0.96,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 80.77,
+                "ext_above_sma20_pct": 16.43,
+                "atr_pct": 3.74,
+                "vol_surge": 5.44
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Extended +16% above 20D avg"
+            ],
+            "score": 66.4
+        },
+        {
+            "symbol": "HINDCON",
+            "name": "Hindcon Chemicals",
+            "ltp": 34.14,
+            "change": 1.6199999999999974,
+            "pct_change": 4.981549815498147,
+            "volume": 243978.0,
+            "rsi": 66.288506,
+            "pe": 36.5,
+            "mcap_cr": 174.76479375,
+            "open": 33.84,
+            "bc_open": 32.52,
+            "bc_close": 32.52,
+            "wk52_high": 35.05,
+            "dist_52w_pct": -2.6,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 29.56,
+                "ext_above_sma20_pct": 15.5,
+                "atr_pct": 5.77,
+                "vol_surge": 4.55
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Extended +16% above 20D avg"
+            ],
+            "score": 59.8
+        },
+        {
+            "symbol": "MKJEWELS",
+            "name": "M K Sons Fine Jewels",
+            "ltp": 197.74,
+            "change": 17.680000000000007,
+            "pct_change": 9.818949239142512,
+            "volume": 35229929.0,
+            "rsi": 75.724335,
+            "pe": 0.0,
+            "mcap_cr": 1113.09348824,
+            "open": 178.5,
+            "bc_open": 173.2,
+            "bc_close": 180.06,
+            "wk52_high": 211.79,
+            "dist_52w_pct": -6.63,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 159.76,
+                "ext_above_sma20_pct": 23.78,
+                "atr_pct": 4.62,
+                "vol_surge": 37.92
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Extended +24% above 20D avg"
+            ],
+            "score": 58.4
+        },
+        {
+            "symbol": "FINEORG",
+            "name": "Fine Organic Industries",
+            "ltp": 7624.5,
+            "change": 353.0,
+            "pct_change": 4.854569208553944,
+            "volume": 189168.0,
+            "rsi": 82.64517,
+            "pe": 46.4,
+            "mcap_cr": 23376.6987012,
+            "open": 7170.0,
+            "bc_open": 6640.0,
+            "bc_close": 7271.5,
+            "wk52_high": 7699.0,
+            "dist_52w_pct": -0.97,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 6355.92,
+                "ext_above_sma20_pct": 19.96,
+                "atr_pct": 3.74,
+                "vol_surge": 4.45
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Overbought RSI 83",
+                "Extended +20% above 20D avg"
+            ],
+            "score": 49.5
+        },
+        {
+            "symbol": "HARSHA",
+            "name": "Harsha Engineers",
+            "ltp": 532.0,
+            "change": 22.19999999999999,
+            "pct_change": 4.354648881914474,
+            "volume": 7412090.0,
+            "rsi": 80.30428,
+            "pe": 28.5,
+            "mcap_cr": 4843.546386,
+            "open": 509.8,
+            "bc_open": 491.0,
+            "bc_close": 509.8,
+            "wk52_high": 556.9,
+            "dist_52w_pct": -4.47,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 444.04,
+                "ext_above_sma20_pct": 19.81,
+                "atr_pct": 3.99,
+                "vol_surge": 3.18
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Overbought RSI 80",
+                "Extended +20% above 20D avg"
+            ],
+            "score": 39.9
+        }
+    ],
+    "rule_based_top_5": [
+        {
+            "symbol": "TOTAL",
+            "name": "Total Transport Systems",
+            "ltp": 94.04,
+            "change": 5.680000000000007,
+            "pct_change": 6.42824807605252,
+            "volume": 77019.0,
+            "rsi": 74.52817,
+            "pe": 10.3,
+            "mcap_cr": 151.65805409200001,
+            "open": 90.3,
+            "bc_open": 85.0,
+            "bc_close": 88.36,
+            "wk52_high": 94.95,
+            "dist_52w_pct": -0.96,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 80.77,
+                "ext_above_sma20_pct": 16.43,
+                "atr_pct": 3.74,
+                "vol_surge": 5.44
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Extended +16% above 20D avg"
+            ],
+            "score": 66.4
+        },
+        {
+            "symbol": "HINDCON",
+            "name": "Hindcon Chemicals",
+            "ltp": 34.14,
+            "change": 1.6199999999999974,
+            "pct_change": 4.981549815498147,
+            "volume": 243978.0,
+            "rsi": 66.288506,
+            "pe": 36.5,
+            "mcap_cr": 174.76479375,
+            "open": 33.84,
+            "bc_open": 32.52,
+            "bc_close": 32.52,
+            "wk52_high": 35.05,
+            "dist_52w_pct": -2.6,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 29.56,
+                "ext_above_sma20_pct": 15.5,
+                "atr_pct": 5.77,
+                "vol_surge": 4.55
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Extended +16% above 20D avg"
+            ],
+            "score": 59.8
+        },
+        {
+            "symbol": "MKJEWELS",
+            "name": "M K Sons Fine Jewels",
+            "ltp": 197.74,
+            "change": 17.680000000000007,
+            "pct_change": 9.818949239142512,
+            "volume": 35229929.0,
+            "rsi": 75.724335,
+            "pe": 0.0,
+            "mcap_cr": 1113.09348824,
+            "open": 178.5,
+            "bc_open": 173.2,
+            "bc_close": 180.06,
+            "wk52_high": 211.79,
+            "dist_52w_pct": -6.63,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 159.76,
+                "ext_above_sma20_pct": 23.78,
+                "atr_pct": 4.62,
+                "vol_surge": 37.92
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Extended +24% above 20D avg"
+            ],
+            "score": 58.4
+        },
+        {
+            "symbol": "FINEORG",
+            "name": "Fine Organic Industries",
+            "ltp": 7624.5,
+            "change": 353.0,
+            "pct_change": 4.854569208553944,
+            "volume": 189168.0,
+            "rsi": 82.64517,
+            "pe": 46.4,
+            "mcap_cr": 23376.6987012,
+            "open": 7170.0,
+            "bc_open": 6640.0,
+            "bc_close": 7271.5,
+            "wk52_high": 7699.0,
+            "dist_52w_pct": -0.97,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 6355.92,
+                "ext_above_sma20_pct": 19.96,
+                "atr_pct": 3.74,
+                "vol_surge": 4.45
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Overbought RSI 83",
+                "Extended +20% above 20D avg"
+            ],
+            "score": 49.5
+        },
+        {
+            "symbol": "HARSHA",
+            "name": "Harsha Engineers",
+            "ltp": 532.0,
+            "change": 22.19999999999999,
+            "pct_change": 4.354648881914474,
+            "volume": 7412090.0,
+            "rsi": 80.30428,
+            "pe": 28.5,
+            "mcap_cr": 4843.546386,
+            "open": 509.8,
+            "bc_open": 491.0,
+            "bc_close": 509.8,
+            "wk52_high": 556.9,
+            "dist_52w_pct": -4.47,
+            "technicals": {
+                "pivot": NaN,
+                "r1": NaN,
+                "s1": NaN,
+                "sma20": 444.04,
+                "ext_above_sma20_pct": 19.81,
+                "atr_pct": 3.99,
+                "vol_surge": 3.18
+            },
+            "next_event": null,
+            "event_risk": false,
+            "catalyst": "",
+            "flags": [
+                "Overbought RSI 80",
+                "Extended +20% above 20D avg"
+            ],
+            "score": 39.9
+        }
+    ],
+    "ai_top_5": [],
+    "notes": {
+        "overall_market_note": "AI analysis temporarily unavailable.",
+        "methodology_note": "AI API request failed. Rule-based results remain authoritative.",
+        "ai_error": "AI ranking failed in both attempts. Primary error: HTTP 401: {\"error\":{\"message\":\"Missing Authentication header\",\"code\":401}}; Fallback error: Fallback request failed with HTTP 401: {\"error\":{\"message\":\"Missing Authentication header\",\"code\":401}}"
+    }
+}

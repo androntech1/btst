@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 24 December 2026
+## ⚡ Latest scan: 28 December 2026
 
-Scanned at 2026-12-25 22:19:50 IST. 21 stocks passed the momentum filter and 8 of them are within 10% of their 52-week high.
+Scanned at 2026-12-29 01:47:53 IST. 15 stocks passed the momentum filter and 5 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Total Transport Systems** (Composite: **85.5/100**)
+- **Top Rule-Based Pick:** **Total Transport Systems** (Composite: **66.4/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Total Transport Systems (`TOTAL`) | 88.36 | +7.03% | 68 | -1.11% | 85.5 |
-| 2 | Fine Organic Industries (`FINEORG`) | 7,271.50 | +10.02% | 79 | -1.74% | 74.6 |
-| 3 | TCPL Packaging (`TCPLPACK`) | 4,835.90 | +3.18% | 68 | -1.49% | 69.2 |
-| 4 | Symbiotec Pharmalab (`SYMBIOTEC`) | 1,817.90 | +7.61% | 70 | -0.82% | 61.2 |
-| 5 | Astra Microwave Products (`ASTRAMICRO`) | 1,892.50 | +4.99% | 65 | -3.44% | 60.1 |
+| 1 | Total Transport Systems (`TOTAL`) | 94.04 | +6.43% | 75 | -0.96% | 66.4 |
+| 2 | Hindcon Chemicals (`HINDCON`) | 34.14 | +4.98% | 66 | -2.60% | 59.8 |
+| 3 | M K Sons Fine Jewels (`MKJEWELS`) | 197.74 | +9.82% | 76 | -6.63% | 58.4 |
+| 4 | Fine Organic Industries (`FINEORG`) | 7,624.50 | +4.85% | 83 | -0.97% | 49.5 |
+| 5 | Harsha Engineers (`HARSHA`) | 532.00 | +4.35% | 80 | -4.47% | 39.9 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
