@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 28 December 2026
+## ⚡ Latest scan: 29 December 2026
 
-Scanned at 2026-12-29 01:47:53 IST. 15 stocks passed the momentum filter and 5 of them are within 10% of their 52-week high.
+Scanned at 2026-12-29 23:00:52 IST. 17 stocks passed the momentum filter and 10 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Total Transport Systems** (Composite: **66.4/100**)
+- **Top Rule-Based Pick:** **Krishana Phoschem** (Composite: **80.3/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Total Transport Systems (`TOTAL`) | 94.04 | +6.43% | 75 | -0.96% | 66.4 |
-| 2 | Hindcon Chemicals (`HINDCON`) | 34.14 | +4.98% | 66 | -2.60% | 59.8 |
-| 3 | M K Sons Fine Jewels (`MKJEWELS`) | 197.74 | +9.82% | 76 | -6.63% | 58.4 |
-| 4 | Fine Organic Industries (`FINEORG`) | 7,624.50 | +4.85% | 83 | -0.97% | 49.5 |
-| 5 | Harsha Engineers (`HARSHA`) | 532.00 | +4.35% | 80 | -4.47% | 39.9 |
+| 1 | Krishana Phoschem (`KRISHANA`) | 258.48 | +3.24% | 69 | -0.54% | 80.3 |
+| 2 | Vadilal Industries (`VADILALIND`) | 8,182.50 | +4.18% | 69 | -3.13% | 62.9 |
+| 3 | Lumax Auto Technologies (`LUMAXTECH`) | 2,746.60 | +1.02% | 73 | -4.99% | 58.8 |
+| 4 | Saakshi Medtech & Panels (`SAAKSHI`) | 398.00 | +2.01% | 70 | -1.73% | 58.4 |
+| 5 | Birla Precision Technologies (`BIRLAPREC`) | 58.58 | +9.99% | 76 | -7.73% | 57.1 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
