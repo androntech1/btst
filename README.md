@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 29 December 2026
+## ⚡ Latest scan: 30 December 2026
 
-Scanned at 2026-12-29 23:00:52 IST. 17 stocks passed the momentum filter and 10 of them are within 10% of their 52-week high.
+Scanned at 2026-12-30 22:46:20 IST. 18 stocks passed the momentum filter and 10 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Krishana Phoschem** (Composite: **80.3/100**)
+- **Top Rule-Based Pick:** **Aditya Infotech** (Composite: **83.9/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Krishana Phoschem (`KRISHANA`) | 258.48 | +3.24% | 69 | -0.54% | 80.3 |
-| 2 | Vadilal Industries (`VADILALIND`) | 8,182.50 | +4.18% | 69 | -3.13% | 62.9 |
-| 3 | Lumax Auto Technologies (`LUMAXTECH`) | 2,746.60 | +1.02% | 73 | -4.99% | 58.8 |
-| 4 | Saakshi Medtech & Panels (`SAAKSHI`) | 398.00 | +2.01% | 70 | -1.73% | 58.4 |
-| 5 | Birla Precision Technologies (`BIRLAPREC`) | 58.58 | +9.99% | 76 | -7.73% | 57.1 |
+| 1 | Aditya Infotech (`CPPLUS`) | 4,720.50 | +7.26% | 66 | -2.64% | 83.9 |
+| 2 | Divis Laboratories (`DIVISLAB`) | 13,290.00 | +0.28% | 74 | -0.06% | 74.7 |
+| 3 | Sona BLW Precision Forgings (`SONACOMS`) | 1,034.00 | +2.38% | 69 | 0.00% | 72.3 |
+| 4 | Craftsman Automation (`CRAFTSMAN`) | 14,193.00 | +4.05% | 74 | -1.42% | 68.2 |
+| 5 | Mask Investments (`MASKINVEST`) | 195.03 | +16.74% | 71 | -2.48% | 63.3 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
