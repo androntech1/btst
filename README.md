@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 30 December 2026
+## ⚡ Latest scan: 31 December 2026
 
-Scanned at 2026-12-30 22:46:20 IST. 18 stocks passed the momentum filter and 10 of them are within 10% of their 52-week high.
+Scanned at 2026-12-31 22:59:35 IST. 11 stocks passed the momentum filter and 7 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Aditya Infotech** (Composite: **83.9/100**)
+- **Top Rule-Based Pick:** **Aimtron Electronics** (Composite: **67.6/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Aditya Infotech (`CPPLUS`) | 4,720.50 | +7.26% | 66 | -2.64% | 83.9 |
-| 2 | Divis Laboratories (`DIVISLAB`) | 13,290.00 | +0.28% | 74 | -0.06% | 74.7 |
-| 3 | Sona BLW Precision Forgings (`SONACOMS`) | 1,034.00 | +2.38% | 69 | 0.00% | 72.3 |
-| 4 | Craftsman Automation (`CRAFTSMAN`) | 14,193.00 | +4.05% | 74 | -1.42% | 68.2 |
-| 5 | Mask Investments (`MASKINVEST`) | 195.03 | +16.74% | 71 | -2.48% | 63.3 |
+| 1 | Aimtron Electronics (`AIMTRON`) | 2,094.05 | +2.76% | 68 | 1.41% | 67.6 |
+| 2 | Alicon Castalloy (`ALICON`) | 1,095.70 | +1.79% | 66 | -2.99% | 61.8 |
+| 3 | TBO Tek (`TBOTEK`) | 1,660.60 | +5.25% | 68 | -6.31% | 60.3 |
+| 4 | Prataap Snacks (`DIAMONDYD`) | 1,166.10 | +5.34% | 81 | -6.34% | 59.4 |
+| 5 | Shoppers Stop (`SHOPERSTOP`) | 430.70 | +5.01% | 73 | -2.56% | 53.6 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 
