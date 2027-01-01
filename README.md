@@ -9,19 +9,19 @@ Automated daily BTST momentum scanner for Indian NSE equities: 52-week-high brea
 
 **[Live dashboard](https://androntech1.github.io/btst/)** | [NIFTY open interest dashboard](https://androntech1.github.io/eod-oi-analysis/)
 
-## ⚡ Latest scan: 31 December 2026
+## ⚡ Latest scan: 01 January 2027
 
-Scanned at 2026-12-31 22:59:35 IST. 11 stocks passed the momentum filter and 7 of them are within 10% of their 52-week high.
+Scanned at 2027-01-01 23:11:40 IST. 13 stocks passed the momentum filter and 9 of them are within 10% of their 52-week high.
 
-- **Top Rule-Based Pick:** **Aimtron Electronics** (Composite: **67.6/100**)
+- **Top Rule-Based Pick:** **Eicher Motors** (Composite: **74.6/100**)
 
 | # | Stock | Price | Day | RSI | From 52W high | Score |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Aimtron Electronics (`AIMTRON`) | 2,094.05 | +2.76% | 68 | 1.41% | 67.6 |
-| 2 | Alicon Castalloy (`ALICON`) | 1,095.70 | +1.79% | 66 | -2.99% | 61.8 |
-| 3 | TBO Tek (`TBOTEK`) | 1,660.60 | +5.25% | 68 | -6.31% | 60.3 |
-| 4 | Prataap Snacks (`DIAMONDYD`) | 1,166.10 | +5.34% | 81 | -6.34% | 59.4 |
-| 5 | Shoppers Stop (`SHOPERSTOP`) | 430.70 | +5.01% | 73 | -2.56% | 53.6 |
+| 1 | Eicher Motors (`EICHERMOT`) | 8,846.00 | +4.25% | 75 | -0.76% | 74.6 |
+| 2 | Madhya Bharat Agro (`MBAPL`) | 209.02 | +2.11% | 69 | -3.37% | 65.5 |
+| 3 | Indo Count Industries (`ICIL`) | 724.70 | +5.65% | 69 | -2.53% | 64.3 |
+| 4 | Solara Active Pharma Sciences (`SOLARA`) | 794.70 | +7.80% | 66 | -0.66% | 60.0 |
+| 5 | CG-VAK Software & Exports (`CGVAK`) | 171.88 | +9.04% | 73 | -4.51% | 57.5 |
 
 _AI ranking was unavailable for this scan; the table is the rule-based ranking._
 

@@ -1,6 +1,7 @@
 {
-    "latest_date": "2026-12-31",
+    "latest_date": "2027-01-01",
     "available_dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
@@ -89,7 +90,7 @@
         "2026-08-27",
         "2026-08-26"
     ],
-    "last_updated": "2026-12-31 22:59:35",
+    "last_updated": "2027-01-01 23:11:40",
     "ai_enabled": true,
     "ai_model": "openrouter/google/gemini-2.5-flash"
 }
